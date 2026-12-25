@@ -3,54 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | Your Name</title>
-<meta name="description" content="Background, resume and skills of Your Name.">
+<title>About me | Ryder Dickinson</title>
+<meta name="description" content="About Ryder Dickinson, with resume, skills and contact details.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;family=Young+Serif&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Funnel+Display:wght@600&amp;display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="top">
 <header>
-  <a class="name" href="index.html">Your Name</a>
+  <a href="index.html">Ryder Dickinson</a>
   <nav aria-label="Main">
     <a href="about.html" aria-current="page">About</a>
     <a href="experiences.html">Global Experiences</a>
     <a href="academics.html">Academics</a>
     <a href="reflection.html">Reflection</a>
+    <a href="journal.html">Journal</a>
+    <a href="photos.html">Photos</a>
   </nav>
 </header>
-<main id="main">
-<section class="band two">
-  <div><div class="ph tall"><span>Portrait of you</span></div></div>
-  <div>
-    <h1>About me</h1>
+<section class="title stack" id="main">
+  <h1>About me</h1>
+  <p><span class="todo">A personal remark about your personality or philosophy of life.</span></p>
+</section>
+</div>
+<main>
+
+<section class="band split narrow">
+  <div class="photo"><img class="portrait" src="images/ryder.jpg" width="1104" height="1437" alt="Ryder Dickinson in a navy blazer and white shirt, smiling in front of wooden doors"></div>
+  <div class="stack">
     <!-- Keep this section under 400 words -->
-    <p><span class="todo">A personal remark about your personality or philosophy of life.</span></p>
     <p><span class="todo">Your academic and career goals.</span></p>
     <p><span class="todo">Your hobbies, abilities and talents.</span></p>
-    <p><span class="todo">A sentence that leads into your global experiences.</span> <a href="experiences.html">Read about them</a></p>
-    <h3 id="contact">Contact</h3>
+    <p><span class="todo">A sentence that leads into your global experiences.</span></p>
+    <h2 id="contact">Contact</h2>
     <p><span class="todo">Email address and LinkedIn link</span></p>
-    <div class="jump"><a href="#resume">Resume</a><a href="#skills">Skills</a></div>
+    <div class="head-row" style="justify-content:flex-start"><a class="link" href="#resume">See my resume</a><a class="link" href="#skills">See my skills</a></div>
   </div>
 </section>
 
-<section class="band blush" id="resume">
+<section class="band stack quiet" id="resume">
   <h2>Resume</h2>
-  <!-- Once the PDF is ready, save it as resume.pdf and use: <a class="btn" href="resume.pdf">Download PDF</a> -->
+  <!-- Once the PDF is ready, save it as resume.pdf and replace the next line with: <a class="btn" href="resume.pdf">Download my resume</a> -->
   <p><span class="todo">The PDF download button goes here once the file is ready.</span></p>
-  <div class="two even">
-    <div><h3>Education</h3><div class="rows"><div><h3><span class="todo">Degree and major</span></h3><p class="soft">University of Florida, <span class="todo">graduation date</span></p></div></div></div>
-    <div><h3>Experience</h3><div class="rows"><div><h3><span class="todo">Position one</span></h3><p class="soft"><span class="todo">Organization, place, dates</span></p><p><span class="todo">What you did and what resulted.</span></p></div><div><h3><span class="todo">Position two</span></h3><p class="soft"><span class="todo">Organization, place, dates</span></p><p><span class="todo">What you did and what resulted.</span></p></div></div></div>
+  <div class="split">
+    <div class="stack">
+      <h3>Education</h3>
+      <div class="rows">
+        <div><h3><span class="todo">Degree and major</span></h3><p>University of Florida, <span class="todo">graduation date</span></p></div>
+      </div>
+    </div>
+    <div class="stack">
+      <h3>Experience</h3>
+      <div class="rows">
+        <div><h3><span class="todo">Position one</span></h3><p><span class="todo">Organization, place, dates</span></p><p><span class="todo">What you did and what resulted.</span></p></div>
+        <div><h3><span class="todo">Position two</span></h3><p><span class="todo">Organization, place, dates</span></p><p><span class="todo">What you did and what resulted.</span></p></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="band" id="skills">
+<section class="band stack" id="skills">
   <h2>Skills</h2>
   <p>These are drawn from the eight career readiness competencies defined by the National Association of Colleges and Employers.</p>
-  <div class="two even">
+  <div class="split">
     <article>
       <h3><span class="todo">Communication</span></h3>
       <dl class="star">
@@ -89,9 +107,21 @@
     </article>
   </div>
 </section>
+
+<section class="band stack quiet">
+  <blockquote><span class="todo">A short quote or testimonial that matters to you.</span></blockquote>
+  <p><span class="todo">Who said it</span></p>
+</section>
+
+<!-- The next step -->
+<section class="next stack">
+  <h2>Next: Global experiences</h2>
+  <p>Three stories from UF and abroad.</p>
+  <a class="btn" href="experiences.html">Continue to Global Experiences</a>
+</section>
 </main>
 <footer>
-  <p>Your Name<br>International Scholars Program, University of Florida</p>
+  <span>Ryder Dickinson, International Scholars Program, University of Florida</span>
   <div>
     <a href="photos.html">Photos</a>
     <a href="journal.html">Journal</a>

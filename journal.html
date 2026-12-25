@@ -3,46 +3,75 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Journal | Your Name</title>
-<meta name="description" content="Journal entries.">
+<title>Journal | Ryder Dickinson</title>
+<meta name="description" content="Journal entries from UF and abroad.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&amp;family=Young+Serif&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Funnel+Display:wght@600&amp;display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="top">
 <header>
-  <a class="name" href="index.html">Your Name</a>
+  <a href="index.html">Ryder Dickinson</a>
   <nav aria-label="Main">
     <a href="about.html">About</a>
     <a href="experiences.html">Global Experiences</a>
     <a href="academics.html">Academics</a>
     <a href="reflection.html">Reflection</a>
+    <a href="journal.html" aria-current="page">Journal</a>
+    <a href="photos.html">Photos</a>
   </nav>
 </header>
-<main id="main">
-<section class="band">
+<section class="title stack" id="main">
   <h1>Journal</h1>
-  <!-- Newest entry first. Copy one <article> for each new entry. -->
-  <div class="rows">
-    <article class="two">
-      <div><h2><span class="todo">Entry title</span></h2><p class="soft"><span class="todo">Date and place</span></p></div>
-      <div><p><span class="todo">The entry itself.</span></p></div>
-    </article>
-    <article class="two">
-      <div><h2><span class="todo">Entry title</span></h2><p class="soft"><span class="todo">Date and place</span></p></div>
-      <div><p><span class="todo">The entry itself.</span></p></div>
-    </article>
-    <article class="two">
-      <div><h2><span class="todo">Entry title</span></h2><p class="soft"><span class="todo">Date and place</span></p></div>
-      <div><p><span class="todo">The entry itself.</span></p></div>
-    </article>
+  <p>What I was thinking at the time.</p>
+</section>
+</div>
+<main>
+
+<!-- Newest entry first. Copy one <article> for each new entry and give it the next free id.
+     Entries 1 to 3 are linked from the matching stories on experiences.html, so keep those ids. -->
+<article class="band split narrow" id="entry-1">
+  <div class="photo"><div class="ph"><span>Photo from that day</span></div></div>
+  <div class="stack">
+    <h2><span class="todo">Entry title</span></h2>
+    <p><span class="todo">Date and place</span></p>
+    <p><span class="todo">The entry itself.</span></p>
+    <a class="link" href="experiences.html#experience-1">Read the campus activity story</a>
   </div>
+</article>
+
+<article class="band split narrow quiet" id="entry-2">
+  <div class="photo"><div class="ph"><span>Photo from that day</span></div></div>
+  <div class="stack">
+    <h2><span class="todo">Entry title</span></h2>
+    <p><span class="todo">Date and place</span></p>
+    <p><span class="todo">The entry itself.</span></p>
+    <a class="link" href="experiences.html#experience-2">Read the language learning story</a>
+  </div>
+</article>
+
+<article class="band split narrow" id="entry-3">
+  <div class="photo"><div class="ph"><span>Photo from that day</span></div></div>
+  <div class="stack">
+    <h2><span class="todo">Entry title</span></h2>
+    <p><span class="todo">Date and place</span></p>
+    <p><span class="todo">The entry itself.</span></p>
+    <a class="link" href="experiences.html#experience-3">Read the international coursework story</a>
+  </div>
+</article>
+
+<!-- The next step -->
+<section class="next stack">
+  <h2>See these moments</h2>
+  <p>Photos from the same places and days.</p>
+  <a class="btn" href="photos.html">See all my photos</a>
 </section>
 </main>
 <footer>
-  <p>Your Name<br>International Scholars Program, University of Florida</p>
+  <span>Ryder Dickinson, International Scholars Program, University of Florida</span>
   <div>
     <a href="photos.html">Photos</a>
     <a href="journal.html">Journal</a>
