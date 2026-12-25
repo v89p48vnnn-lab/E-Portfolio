@@ -1,6 +1,6 @@
 # ePortfolio requirements
 
-UF International Scholars Program (ISP). Round 1 was transcribed from the assignment pages; round 2 (required tabs) was given as a quote.
+UF International Scholars Program (ISP). Round 1 was transcribed from the assignment pages; round 2 (additional sections) was given as a quote.
 More requirements may follow.
 
 **Platform:** fully custom website, kept on GitHub and served from a custom domain.
@@ -15,10 +15,10 @@ More requirements may follow.
 | Skills | At least 4 of the 8 NACE skills, each explained with STAR |
 | Global Experiences | At least 3, each at least 300 words |
 | Final Reflection | At least 700 words, or 5 minutes of video/audio |
-| Relevant Coursework | Must have its own tab |
-| Research | Must have its own tab |
-| Photos | Must have its own tab |
-| Journal | Must have its own tab |
+| Relevant Coursework | Must be included; placement is flexible |
+| Research | Must be included; placement is flexible |
+| Photos | Must be included; placement is flexible |
+| Journal | Must be included; placement is flexible |
 
 Separate mandatory task: complete the **Career Competency Assessment** (linked from the Skills section of the assignment).
 
@@ -143,7 +143,7 @@ Prompts (two more sets are linked from the assignment):
 - Which experiences demonstrated strengths and talents? Why?
 - How does UF and ISP global learning connect to life after graduation?
 
-## Required tabs (round 2)
+## Additional sections (round 2)
 
 > "at a minimum include tabs for Relevant Coursework, Research, Photos, and Journal."
 
@@ -153,6 +153,9 @@ Prompts (two more sets are linked from the assignment):
 - [ ] Journal
 
 No length or content rules were given for these four.
+
+**Decision:** "tabs" is interpreted loosely. All four must be present and easy to find,
+but they do not each need a place in the navigation banner.
 
 ## Still unknown
 
