@@ -109,6 +109,15 @@ nav a[aria-current] { box-shadow: inset 0 -3px var(--accent); }
 .wrote img, .wrote .ph { height: 100%; min-height: 170px; }
 @media (min-width: 560px) { .wrote { grid-template-columns: 2fr 3fr; } }
 
+/* Journal: list of days, then full entries */
+.days { background: var(--pale); }
+.days nav { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 22px; width: auto; }
+.days nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.entry { padding-block: clamp(32px, 3.6vw, 56px); }
+.entry h2 { font-size: clamp(26px, 2.3vw, 34px); line-height: 1.12; letter-spacing: -.03em; max-width: 26em; }
+.entry p { max-width: 68ch; overflow-wrap: anywhere; }
+.entry h3 { margin-top: 10px; }
+
 /* Photos. Replace <div class="ph">...</div> with <img src="images/..." alt="..."> */
 .ph { display: grid; place-items: center; padding: 20px; text-align: center; font-size: 16px; line-height: 1.35;
   background: #d5dde7; box-shadow: inset 0 0 0 1px #b7c3d2; }
