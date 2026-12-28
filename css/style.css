@@ -107,7 +107,7 @@ nav a[aria-current] { box-shadow: inset 0 -3px var(--accent); }
 .wrote > div:last-child { padding: 18px 22px; }
 .wrote h3 { font-size: 18px; }
 .wrote img, .wrote .ph { height: 100%; min-height: 170px; }
-@media (min-width: 560px) { .wrote { grid-template-columns: 2fr 3fr; } }
+@media (min-width: 560px) { .wrote:has(> .ph, > img) { grid-template-columns: 2fr 3fr; } } /* two columns only when it has a photo */
 
 /* Journal: list of days, then full entries */
 .days { background: var(--pale); }
@@ -124,6 +124,7 @@ nav a[aria-current] { box-shadow: inset 0 -3px var(--accent); }
 .photo img, .photo .ph { height: clamp(280px, 36vw, 480px); }
 .photo img.portrait { height: auto; max-height: 640px; filter: saturate(.82); }
 .gallery { display: grid; gap: 24px 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.gallery figure { max-width: 620px; }
 .gallery img, .gallery .ph { height: clamp(230px, 24vw, 340px); }
 
 /* Skills */
